@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtualenv
+venv/
+.env
+
+# Django
+db.sqlite3
+staticfiles/
+
+# Docker
+*.pid
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store

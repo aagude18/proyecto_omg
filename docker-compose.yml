@@ -1,0 +1,34 @@
+services:
+  db:
+    image: postgres:16
+    container_name: restaurante_db
+    environment:
+      POSTGRES_DB: restaurante
+      POSTGRES_USER: restaurante_user
+      POSTGRES_PASSWORD: restaurante_pass
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  web:
+    build: ./backend
+    container_name: restaurante_web
+    command: python manage.py runserver 0.0.0.0:8000
+    volumes:
+      - ./backend:/app
+    ports:
+      - "8000:8000"
+    environment:
+      DJANGO_SECRET_KEY: "cambia-esto-luego"
+      DJANGO_DEBUG: "1"
+      DB_NAME: "restaurante"
+      DB_USER: "restaurante_user"
+      DB_PASSWORD: "restaurante_pass"
+      DB_HOST: "db"
+      DB_PORT: "5432"
+    depends_on:
+      - db
+
+volumes:
+  postgres_data:
