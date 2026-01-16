@@ -1,4 +1,5 @@
 from django.db import models
+from decimal import Decimal
 
 
 class Ingrediente(models.Model):
@@ -11,18 +12,9 @@ class Ingrediente(models.Model):
     ]
 
     nombre = models.CharField(max_length=100, unique=True)
-    unidad_compra = models.CharField(
-        max_length=2,
-        choices=UNIDAD_CHOICES
-    )
-    cantidad_compra = models.DecimalField(
-        max_digits=10,
-        decimal_places=2
-    )
-    costo_compra = models.DecimalField(
-        max_digits=10,
-        decimal_places=2
-    )
+    unidad_compra = models.CharField(max_length=2, choices=UNIDAD_CHOICES)
+    cantidad_compra = models.DecimalField(max_digits=10, decimal_places=2)
+    costo_compra = models.DecimalField(max_digits=10, decimal_places=2)
     cantidad_base = models.DecimalField(
         max_digits=10,
         decimal_places=2,
@@ -32,10 +24,10 @@ class Ingrediente(models.Model):
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 
-    def costo_unitario_base(self):
-        if self.cantidad_base > 0:
+    def costo_unitario_base(self) -> Decimal:
+        if self.cantidad_base and self.cantidad_base > 0:
             return self.costo_compra / self.cantidad_base
-        return 0
+        return Decimal("0")
 
     def __str__(self):
         return self.nombre

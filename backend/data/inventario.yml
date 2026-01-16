@@ -1,0 +1,1776 @@
+- nombre: ACEITE DE CANOLA
+  unidad_compra: ml
+  cantidad_compra: 1500
+  costo_compra: 14500
+  cantidad_base: 1500
+
+- nombre: ACEITE DE SOYA
+  unidad_compra: ml
+  cantidad_compra: 1000
+  costo_compra: 7000
+  cantidad_base: 1000
+
+- nombre: ACEITE GIRASOL
+  unidad_compra: ml
+  cantidad_compra: 1000
+  costo_compra: 3700
+  cantidad_base: 1000
+
+- nombre: ACEITE OLIVAS
+  unidad_compra: ml
+  cantidad_compra: 1000
+  costo_compra: 7560
+  cantidad_base: 1000
+
+- nombre: ACEITE PALMA
+  unidad_compra: ml
+  cantidad_compra: 1000
+  costo_compra: 3400
+  cantidad_base: 1000
+
+- nombre: ACEITUNAS
+  unidad_compra: g
+  cantidad_compra: 1000
+  costo_compra: 6500
+  cantidad_base: 1000
+
+- nombre: ACELGA
+  unidad_compra: g
+  cantidad_compra: 1000
+  costo_compra: 4000
+  cantidad_base: 1000
+
+- nombre: AGUACATE
+  unidad_compra: g
+  cantidad_compra: 1000
+  costo_compra: 33333
+  cantidad_base: 1000
+
+- nombre: AJI COMUN
+  unidad_compra: g
+  cantidad_compra: 100
+  costo_compra: 2900
+  cantidad_base: 100
+
+- nombre: AJI TABASCO
+  unidad_compra: g
+  cantidad_compra: 60
+  costo_compra: 11500
+  cantidad_base: 60
+
+- nombre: AJIACO SOBRE
+  unidad_compra: g
+  cantidad_compra: 1000
+  costo_compra: 1234
+  cantidad_base: 1000
+
+- nombre: AJO
+  unidad_compra: g
+  cantidad_compra: 100
+  costo_compra: 1234
+  cantidad_base: 100
+
+- nombre: AJONJOLI
+  unidad_compra: g
+  cantidad_compra: 1000
+  costo_compra: 1789
+  cantidad_base: 1000
+
+- nombre: AJOPOLVO
+  unidad_compra: g
+  cantidad_compra: 1000
+  costo_compra: 2456
+  cantidad_base: 1000
+
+- nombre: ALBAHACA
+  unidad_compra: g
+  cantidad_compra: 300
+  costo_compra: 850
+  cantidad_base: 300
+
+- nombre: ALCACHOFAS
+  unidad_compra: g
+  cantidad_compra: 1000
+  costo_compra: 4567
+  cantidad_base: 1000
+
+- nombre: ALCAPARRAS
+  unidad_compra: g
+  cantidad_compra: 250
+  costo_compra: 6500
+  cantidad_base: 250
+
+- nombre: ALMEJAS CON BALVA
+  unidad_compra: g
+  cantidad_compra: 1000
+  costo_compra: 3400
+  cantidad_base: 1000
+
+- nombre: ALMEJAS SIN BALVA
+  unidad_compra: g
+  cantidad_compra: 1000
+  costo_compra: 8500
+  cantidad_base: 1000
+
+- nombre: ALMENDRAS
+  unidad_compra: g
+  cantidad_compra: 1000
+  costo_compra: 1789
+  cantidad_base: 1000
+
+- nombre: ALVERJAS
+  unidad_compra: g
+  cantidad_compra: 1000
+  costo_compra: 980
+  cantidad_base: 1000
+
+- nombre: ANCHOAS GOURMET ACYT OLIVA
+  unidad_compra: g
+  cantidad_compra: 30
+  costo_compra: 21200
+  cantidad_base: 30
+
+- nombre: "ANILLOS DE CALAMAR"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 7800.00
+  cantidad_base: 1000
+
+- nombre: "ANIS ESTRELLADO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2156.00
+  cantidad_base: 1000
+
+- nombre: "ANIS SEMILLA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3500.00
+  cantidad_base: 1000
+
+- nombre: "ANIZ ESTRELLADO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 24000.00
+  cantidad_base: 1000
+
+- nombre: "APIO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3450.00
+  cantidad_base: 1000
+
+- nombre: "ARROZ"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 4000.00
+  cantidad_base: 1000
+
+- nombre: "ARROZ ARBOREO"
+  unidad_compra: "g"
+  cantidad_compra: 1100
+  costo_compra: 23990.00
+  cantidad_base: 1100
+
+- nombre: "ARROZ PARBORIZADO"
+  unidad_compra: "g"
+  cantidad_compra: 5000
+  costo_compra: 28990.00
+  cantidad_base: 5000
+
+- nombre: "AZAFRAN"
+  unidad_compra: "g"
+  cantidad_compra: 4
+  costo_compra: 35000.00
+  cantidad_base: 4
+
+- nombre: "AZUCAR"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3000.00
+  cantidad_base: 1000
+
+- nombre: "AZUCAR 3X"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 9800.00
+  cantidad_base: 1000
+
+- nombre: "AZUCAR MORENA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3500.00
+  cantidad_base: 1000
+
+- nombre: "BANANO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 4350.00
+  cantidad_base: 1000
+
+- nombre: "BANANO PEQUEÑO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2500.00
+  cantidad_base: 1000
+
+- nombre: "BECHAMEL SOBRE"
+  unidad_compra: "g"
+  cantidad_compra: 50
+  costo_compra: 3100.00
+  cantidad_base: 50
+
+- nombre: "BOLOÑESA SOBRE"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2345.00
+  cantidad_base: 1000
+
+- nombre: "BONDIOLA"
+  unidad_compra: "g"
+  cantidad_compra: 830
+  costo_compra: 16000.00
+  cantidad_base: 830
+
+- nombre: "BOROJO"
+  unidad_compra: "g"
+  cantidad_compra: 800
+  costo_compra: 6430.00
+  cantidad_base: 800
+
+- nombre: "BRANDY"
+  unidad_compra: "ml"
+  cantidad_compra: 1000
+  costo_compra: 1666.00
+  cantidad_base: 1000
+
+- nombre: "BRAZO DE RES"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "BROCOLI"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3450.00
+  cantidad_base: 1000
+
+- nombre: "CABEZA DE PESCADO"
+  unidad_compra: "g"
+  cantidad_compra: 500
+  costo_compra: 6600.00
+  cantidad_base: 500
+
+- nombre: "CADERA RES"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2456.00
+  cantidad_base: 1000
+
+- nombre: "CAFÉ INSTANTANEO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "CAFÉ MOLIDO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2345.00
+  cantidad_base: 1000
+
+- nombre: "CALABAZIN VERDE"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 4500.00
+  cantidad_base: 1000
+
+- nombre: "CALAMAR"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3450.00
+  cantidad_base: 1000
+
+- nombre: "CALDO DE GALLINA"
+  unidad_compra: "g"
+  cantidad_compra: 132
+  costo_compra: 4190.00
+  cantidad_base: 132
+
+- nombre: "CALDO DE PESCADO"
+  unidad_compra: "g"
+  cantidad_compra: 115
+  costo_compra: 3900.00
+  cantidad_base: 115
+
+- nombre: "CALDO DE RES"
+  unidad_compra: "g"
+  cantidad_compra: 126
+  costo_compra: 4590.00
+  cantidad_base: 126
+
+- nombre: "CAMARON"
+  unidad_compra: "g"
+  cantidad_compra: 845
+  costo_compra: 43000.00
+  cantidad_base: 845
+
+- nombre: "CAMARONES 1"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 34500.00
+  cantidad_base: 1000
+
+- nombre: "CAMARONES 2"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3000.00
+  cantidad_base: 1000
+
+- nombre: "CAMARONES 3"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1850.00
+  cantidad_base: 1000
+
+- nombre: "CANELA"
+  unidad_compra: "g"
+  cantidad_compra: 500
+  costo_compra: 12000.00
+  cantidad_base: 500
+
+- nombre: "CANELON"
+  unidad_compra: "g"
+  cantidad_compra: 500
+  costo_compra: 7500.00
+  cantidad_base: 500
+
+- nombre: "CARACOL"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 4350.00
+  cantidad_base: 1000
+
+- nombre: "CARAMBOLO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1300.00
+  cantidad_base: 1000
+
+- nombre: "CAVIAR MALOSSOL"
+  unidad_compra: "g"
+  cantidad_compra: 30
+  costo_compra: 450000.00
+  cantidad_base: 30
+
+- nombre: "CEBOLLA BLANCA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1850.00
+  cantidad_base: 1000
+
+- nombre: "CEBOLLA LARGA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3000.00
+  cantidad_base: 1000
+
+- nombre: "CEBOLLAPOLVO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3700.00
+  cantidad_base: 1000
+
+- nombre: "CEBOLLIN"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1345.00
+  cantidad_base: 1000
+
+- nombre: "CEMOLA"
+  unidad_compra: "g"
+  cantidad_compra: 500
+  costo_compra: 7000.00
+  cantidad_base: 500
+
+- nombre: "CERDO BRAZO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1300.00
+  cantidad_base: 1000
+
+- nombre: "CERDO COSTILLAS"
+  unidad_compra: "g"
+  cantidad_compra: 3647
+  costo_compra: 123000.00
+  cantidad_base: 3647
+
+- nombre: "CERDO COSTILLAS CARNUDAS"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2456.00
+  cantidad_base: 1000
+
+- nombre: "CERDO ECONOMICA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2345.00
+  cantidad_base: 1000
+
+- nombre: "CERDO LOMO ANCHO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2500.00
+  cantidad_base: 1000
+
+- nombre: "CERDO MOLIDA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1234.00
+  cantidad_base: 1000
+
+- nombre: "CERDO OTRA 2"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "CERDO OTRA 3"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1566.00
+  cantidad_base: 1000
+
+- nombre: "CERDO OTRA 4"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1666.00
+  cantidad_base: 1000
+
+- nombre: "CERDO OTRA 5"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1789.00
+  cantidad_base: 1000
+
+- nombre: "CERDO PERNIL"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 4350.00
+  cantidad_base: 1000
+
+- nombre: "CERVEZA"
+  unidad_compra: "ml"
+  cantidad_compra: 300
+  costo_compra: 6000.00
+  cantidad_base: 300
+
+- nombre: "CHAMPIÑONES FRESCOS"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 4350.00
+  cantidad_base: 1000
+
+- nombre: "CHATAS RES"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 4350.00
+  cantidad_base: 1000
+
+- nombre: "CHIPIRONES"
+  unidad_compra: "g"
+  cantidad_compra: 500
+  costo_compra: 19000.00
+  cantidad_base: 500
+
+- nombre: "CHIRIMOYA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2345.00
+  cantidad_base: 1000
+
+- nombre: "CHOCOLATE BARRA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 850.00
+  cantidad_base: 1000
+
+- nombre: "CHOCOLATE COVERTURA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2500.00
+  cantidad_base: 1000
+
+- nombre: "CILANTRO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2500.00
+  cantidad_base: 1000
+
+- nombre: "CLAVOS DE OLOR"
+  unidad_compra: "g"
+  cantidad_compra: 500
+  costo_compra: 15500.00
+  cantidad_base: 500
+
+- nombre: "COCACOLA"
+  unidad_compra: "ml"
+  cantidad_compra: 1500
+  costo_compra: 5500.00
+  cantidad_base: 1500
+
+- nombre: "COCO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1234.00
+  cantidad_base: 1000
+
+- nombre: "COCO DESHIDRATADO"
+  unidad_compra: "g"
+  cantidad_compra: 100
+  costo_compra: 7500.00
+  cantidad_base: 100
+
+- nombre: "COCO FRESCO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1300.00
+  cantidad_base: 1000
+
+- nombre: "COCOA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1345.00
+  cantidad_base: 1000
+
+- nombre: "COLIFLOR"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2345.00
+  cantidad_base: 1000
+
+- nombre: "COLOR AMARILLO"
+  unidad_compra: "g"
+  cantidad_compra: 500
+  costo_compra: 5000.00
+  cantidad_base: 500
+
+- nombre: "COLOR CARAMELO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1345.00
+  cantidad_base: 1000
+
+- nombre: "COSTILLA DE RES"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1300.00
+  cantidad_base: 1000
+
+- nombre: "COSTILLA AHUMADA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 18000.00
+  cantidad_base: 1000
+
+- nombre: "CREMA DE LECHE"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 9456.00
+  cantidad_base: 1000
+
+- nombre: "CREMA MARINERA SOBRE"
+  unidad_compra: "g"
+  cantidad_compra: 70
+  costo_compra: 3300.00
+  cantidad_base: 70
+
+- nombre: "CURRY"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3400.00
+  cantidad_base: 1000
+
+- nombre: "DEMIGLASE SOBRE"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1300.00
+  cantidad_base: 1000
+
+- nombre: "ESCENCIA DE COCO"
+  unidad_compra: "g"
+  cantidad_compra: 80
+  costo_compra: 4000.00
+  cantidad_base: 80
+
+- nombre: "ESPAGUETI"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2345.00
+  cantidad_base: 1000
+
+- nombre: "ESPINACA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1345.00
+  cantidad_base: 1000
+
+- nombre: "ESTRAGON"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "EXTACTO DE COCO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 850.00
+  cantidad_base: 1000
+
+- nombre: "EXTRACTO DE LIMON"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3589.00
+  cantidad_base: 1000
+
+- nombre: "EXTRACTO DE PIÑA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2500.00
+  cantidad_base: 1000
+
+- nombre: "FAIZAN"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 70000.00
+  cantidad_base: 1000
+
+- nombre: "FALSO LOMO RES"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1666.00
+  cantidad_base: 1000
+
+- nombre: "FECULA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1666.00
+  cantidad_base: 1000
+
+- nombre: "FETUCCINE"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1300.00
+  cantidad_base: 1000
+
+- nombre: "FIDEOS CORTO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 4350.00
+  cantidad_base: 1000
+
+- nombre: "FIDEOS LARGO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2500.00
+  cantidad_base: 1000
+
+- nombre: "FILETE DE RES"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 4000.00
+  cantidad_base: 1000
+
+- nombre: "FRAMBUESAS"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 12500.00
+  cantidad_base: 1000
+
+- nombre: "FRESA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2456.00
+  cantidad_base: 1000
+
+- nombre: "FUSILE"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1566.00
+  cantidad_base: 1000
+
+- nombre: "GALLETA DE SODA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 7800.00
+  cantidad_base: 1000
+
+- nombre: "GAMBAS"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 4567.00
+  cantidad_base: 1000
+
+- nombre: "GRANADILLA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "GUAYABA"
+  unidad_compra: "g"
+  cantidad_compra: 588
+  costo_compra: 3500.00
+  cantidad_base: 588
+
+- nombre: "GUAYABA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 6550.00
+  cantidad_base: 1000
+
+- nombre: "GULUPA"
+  unidad_compra: "g"
+  cantidad_compra: 500
+  costo_compra: 1234.00
+  cantidad_base: 500
+
+- nombre: "HABICHUELAS"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1234.00
+  cantidad_base: 1000
+
+- nombre: "HABICHUELIN"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2456.00
+  cantidad_base: 1000
+
+- nombre: "HARINA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3450.00
+  cantidad_base: 1000
+
+- nombre: "HUESOS DE POLLO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3600.00
+  cantidad_base: 1000
+
+- nombre: "HUESOS DE RES"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3500.00
+  cantidad_base: 1000
+
+- nombre: "HUEVOS DE CODORNIZ"
+  unidad_compra: "g"
+  cantidad_compra: 30
+  costo_compra: 11000.00
+  cantidad_base: 30
+
+- nombre: "HUEVOS GALLINA"
+  unidad_compra: "g"
+  cantidad_compra: 30
+  costo_compra: 10000.00
+  cantidad_base: 30
+
+- nombre: "HUMO LIQUIDO"
+  unidad_compra: "ml"
+  cantidad_compra: 500
+  costo_compra: 7000.00
+  cantidad_base: 500
+
+- nombre: "JAMON CERRANO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 7800.00
+  cantidad_base: 1000
+
+- nombre: "JAMON DE CERDO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3400.00
+  cantidad_base: 1000
+
+- nombre: "JAMON DE POLLO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 8500.00
+  cantidad_base: 1000
+
+- nombre: "JAMÓN PROSCIUTTO DEVODIER DI PARMA"
+  unidad_compra: "g"
+  cantidad_compra: 80
+  costo_compra: 33700.00
+  cantidad_base: 80
+
+- nombre: "JENGIBRE"
+  unidad_compra: "g"
+  cantidad_compra: 500
+  costo_compra: 4500.00
+  cantidad_base: 500
+
+- nombre: "KIWI"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1566.00
+  cantidad_base: 1000
+
+- nombre: "LANGOSTA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 67000.00
+  cantidad_base: 1000
+
+- nombre: "LANGOSTINOS"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 35000.00
+  cantidad_base: 1000
+
+- nombre: "LASAÑA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2456.00
+  cantidad_base: 1000
+
+- nombre: "LAUREL"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3780.00
+  cantidad_base: 1000
+
+- nombre: "LECHE CONDENSADA"
+  unidad_compra: "ml"
+  cantidad_compra: 700
+  costo_compra: 13600.00
+  cantidad_base: 700
+
+- nombre: "LECHE DE COCO"
+  unidad_compra: "ml"
+  cantidad_compra: 100
+  costo_compra: 7500.00
+  cantidad_base: 100
+
+- nombre: "LECHE DESLACTOZADA"
+  unidad_compra: "ml"
+  cantidad_compra: 1000
+  costo_compra: 2400.00
+  cantidad_base: 1000
+
+- nombre: "LECHE ENTERA"
+  unidad_compra: "ml"
+  cantidad_compra: 1000
+  costo_compra: 2100.00
+  cantidad_base: 1000
+
+- nombre: "LECHUGA BATAVIA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "LECHUGA CRESPA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1566.00
+  cantidad_base: 1000
+
+- nombre: "LECHUGA MORADA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1666.00
+  cantidad_base: 1000
+
+- nombre: "LENGUA DE RES"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1234.00
+  cantidad_base: 1000
+
+- nombre: "LENTEJA"
+  unidad_compra: "g"
+  cantidad_compra: 500
+  costo_compra: 3600.00
+  cantidad_base: 500
+
+- nombre: "LIMA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 4560.00
+  cantidad_base: 1000
+
+- nombre: "LIMÓN"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1666.00
+  cantidad_base: 1000
+
+- nombre: "LITCHI"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1789.00
+  cantidad_base: 1000
+
+- nombre: "LOMO FINO DE RES"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 35000.00
+  cantidad_base: 1000
+
+- nombre: "MAIZ MAZORCA"
+  unidad_compra: "g"
+  cantidad_compra: 2575
+  costo_compra: 6500.00
+  cantidad_base: 2575
+
+- nombre: "MANDARINA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2345.00
+  cantidad_base: 1000
+
+- nombre: "MANGO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "MANGO PUÑPA"
+  unidad_compra: "g"
+  cantidad_compra: 520
+  costo_compra: 3578.00
+  cantidad_base: 520
+
+- nombre: "MANGOO"
+  unidad_compra: "g"
+  cantidad_compra: 750
+  costo_compra: 3457.00
+  cantidad_base: 750
+
+- nombre: "MANI"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2345.00
+  cantidad_base: 1000
+
+- nombre: "MANTEQUILLA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3450.00
+  cantidad_base: 1000
+
+- nombre: "MANZANA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1345.00
+  cantidad_base: 1000
+
+- nombre: "MARACUYA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 850.00
+  cantidad_base: 1000
+
+- nombre: "MARGARINA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 7800.00
+  cantidad_base: 1000
+
+- nombre: "MASA DE HOJALDRE X 500"
+  unidad_compra: "g"
+  cantidad_compra: 500
+  costo_compra: 17200.00
+  cantidad_base: 500
+
+- nombre: "MEJILLONES"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 23000.00
+  cantidad_base: 1000
+
+- nombre: "MELON"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2500.00
+  cantidad_base: 1000
+
+- nombre: "MIEL DE AVEJAS"
+  unidad_compra: "ml"
+  cantidad_compra: 500
+  costo_compra: 17700.00
+  cantidad_base: 500
+
+- nombre: "MIGA DE PAN"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 8500.00
+  cantidad_base: 1000
+
+- nombre: "MIX DE MARISCOS"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2345.00
+  cantidad_base: 1000
+
+- nombre: "MOLIDA DE CERDO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2345.00
+  cantidad_base: 1000
+
+- nombre: "MOLIDA DE POLLO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "MOLIDA DE RES"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1789.00
+  cantidad_base: 1000
+
+- nombre: "MORA"
+  unidad_compra: "g"
+  cantidad_compra: 643
+  costo_compra: 4350.00
+  cantidad_base: 643
+
+- nombre: "MORTADELA"
+  unidad_compra: "g"
+  cantidad_compra: 680
+  costo_compra: 13600.00
+  cantidad_base: 680
+
+- nombre: "MOSTAZA"
+  unidad_compra: "g"
+  cantidad_compra: 4300
+  costo_compra: 200.00
+  cantidad_base: 4300
+
+- nombre: "NAPOLITANA SOBRE"
+  unidad_compra: "g"
+  cantidad_compra: 150
+  costo_compra: 3450.00
+  cantidad_base: 150
+
+- nombre: "NARANJA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3589.00
+  cantidad_base: 1000
+
+- nombre: "NUEZ MOSCADA"
+  unidad_compra: "g"
+  cantidad_compra: 10
+  costo_compra: 4050.00
+  cantidad_base: 10
+
+- nombre: "OREGANO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 5678.00
+  cantidad_base: 1000
+
+- nombre: "OSTRAS"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 18000.00
+  cantidad_base: 1000
+
+- nombre: "PALMITOS VEGETAL"
+  unidad_compra: "g"
+  cantidad_compra: 400
+  costo_compra: 12000.00
+  cantidad_base: 400
+
+- nombre: "PALTA"
+  unidad_compra: "g"
+  cantidad_compra: 1
+  costo_compra: 900.00
+  cantidad_base: 1
+
+- nombre: "PAN BRIOSH"
+  unidad_compra: "g"
+  cantidad_compra: 1
+  costo_compra: 1200.00
+  cantidad_base: 1
+
+- nombre: "PAN DANES"
+  unidad_compra: "g"
+  cantidad_compra: 1
+  costo_compra: 850.00
+  cantidad_base: 1
+
+- nombre: "PAN FRANCES"
+  unidad_compra: "g"
+  cantidad_compra: 6000
+  costo_compra: 4500.00
+  cantidad_base: 6000
+
+- nombre: "PAN MOLDE"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3400.00
+  cantidad_base: 1000
+
+- nombre: "PAPA AMARILLA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1789.00
+  cantidad_base: 1000
+
+- nombre: "PAPA PARDA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2345.00
+  cantidad_base: 1000
+
+- nombre: "PAPA ROJA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "PAPAYA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2156.00
+  cantidad_base: 1000
+
+- nombre: "PAPAYA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3500.00
+  cantidad_base: 1000
+
+- nombre: "PAPRIKA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 9800.00
+  cantidad_base: 1000
+
+- nombre: "PASTA DE TOMATE"
+  unidad_compra: "g"
+  cantidad_compra: 3600
+  costo_compra: 35000.00
+  cantidad_base: 3600
+
+- nombre: "PASTA FUSILE"
+  unidad_compra: "g"
+  cantidad_compra: 250
+  costo_compra: 4500.00
+  cantidad_base: 250
+
+- nombre: "PATO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 8900.00
+  cantidad_base: 1000
+
+- nombre: "PAVO ENTERO"
+  unidad_compra: "g"
+  cantidad_compra: 1
+  costo_compra: 135000.00
+  cantidad_base: 1
+
+- nombre: "PAVO PERNIL"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 65000.00
+  cantidad_base: 1000
+
+- nombre: "PECHUGA POLLO"
+  unidad_compra: "g"
+  cantidad_compra: 1
+  costo_compra: 13.28
+  cantidad_base: 1
+
+- nombre: "PENNE RIGATE"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "PEPINILLOS"
+  unidad_compra: "g"
+  cantidad_compra: 250
+  costo_compra: 4700.00
+  cantidad_base: 250
+
+- nombre: "PERA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "PEREJIL"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1345.00
+  cantidad_base: 1000
+
+- nombre: "PEREJIL23"
+  unidad_compra: "g"
+  cantidad_compra: 237
+  costo_compra: 1500.00
+  cantidad_base: 237
+
+- nombre: "PESCADO BAGRE"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "PESCADO BASA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3500.00
+  cantidad_base: 1000
+
+- nombre: "PESCADO MERO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1345.00
+  cantidad_base: 1000
+
+- nombre: "PESCADO ROBALO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 850.00
+  cantidad_base: 1000
+
+- nombre: "PESCADO SALMON"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2500.00
+  cantidad_base: 1000
+
+- nombre: "PESCADO SARDINAS EN LATA X 200"
+  unidad_compra: "g"
+  cantidad_compra: 200
+  costo_compra: 9400.00
+  cantidad_base: 200
+
+- nombre: "PESCADO TILAPIA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3589.00
+  cantidad_base: 1000
+
+- nombre: "PIERNA DE RES"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1566.00
+  cantidad_base: 1000
+
+- nombre: "PIMENTON"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 850.00
+  cantidad_base: 1000
+
+- nombre: "PIMIENTA BLANCA"
+  unidad_compra: "g"
+  cantidad_compra: 250
+  costo_compra: 15600.00
+  cantidad_base: 250
+
+- nombre: "PIMIENTA NEGRA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 7000.00
+  cantidad_base: 1000
+
+- nombre: "PIMIENTA ROJA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 7500.00
+  cantidad_base: 1000
+
+- nombre: "PIÑA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 5678.00
+  cantidad_base: 1000
+
+- nombre: "PIÑONES"
+  unidad_compra: "g"
+  cantidad_compra: 200
+  costo_compra: 12500.00
+  cantidad_base: 200
+
+- nombre: "PLATANO MADURO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2500.00
+  cantidad_base: 1000
+
+- nombre: "PLATANO VERDE"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3589.00
+  cantidad_base: 1000
+
+- nombre: "POLLO ALAS"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3780.00
+  cantidad_base: 1000
+
+- nombre: "POLLO CONTRAMUSLO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3400.00
+  cantidad_base: 1000
+
+- nombre: "POLLO DAVID"
+  unidad_compra: "g"
+  cantidad_compra: 610
+  costo_compra: 15000.00
+  cantidad_base: 610
+
+- nombre: "POLLO ENTERO"
+  unidad_compra: "g"
+  cantidad_compra: 1
+  costo_compra: 10.27
+  cantidad_base: 1
+
+- nombre: "POLLO MENUDENCIAS"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2456.00
+  cantidad_base: 1000
+
+- nombre: "POLLO PECHUGA"
+  unidad_compra: "g"
+  cantidad_compra: 1
+  costo_compra: 12.99
+  cantidad_base: 1
+
+- nombre: "POLLO PECHUGA LUZ"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 14650.00
+  cantidad_base: 1000
+
+- nombre: "POLLO PENIL"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3700.00
+  cantidad_base: 1000
+
+- nombre: "POLLO PERNIL COMPLETO"
+  unidad_compra: "g"
+  cantidad_compra: 1
+  costo_compra: 7.40
+  cantidad_base: 1
+
+- nombre: "PUERRO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3500.00
+  cantidad_base: 1000
+
+- nombre: "PUNTA DE ANCA DE RES"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2500.00
+  cantidad_base: 1000
+
+- nombre: "QUESO AMARILLO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "QUESO AMERICANO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3500.00
+  cantidad_base: 1000
+
+- nombre: "QUESO AZUL"
+  unidad_compra: "g"
+  cantidad_compra: 500
+  costo_compra: 75000.00
+  cantidad_base: 500
+
+- nombre: "QUESO COSTEÑO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "QUESO CREMA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1345.00
+  cantidad_base: 1000
+
+- nombre: "QUESO CUAJADA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 850.00
+  cantidad_base: 1000
+
+- nombre: "QUESO HOLANDES"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3589.00
+  cantidad_base: 1000
+
+- nombre: "QUESO MOZARELA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2345.00
+  cantidad_base: 1000
+
+- nombre: "QUESO PARMESANO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2156.00
+  cantidad_base: 1000
+
+- nombre: "QUESO QUESITO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2500.00
+  cantidad_base: 1000
+
+- nombre: "RAVIOLIS"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 45000.00
+  cantidad_base: 1000
+
+- nombre: "REMOLACHA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "REPOLLITAS DE BRUCELAS"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 5678.00
+  cantidad_base: 1000
+
+- nombre: "REPOLLO BLANCO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 8750.00
+  cantidad_base: 1000
+
+- nombre: "REPOLLO MORADO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3780.00
+  cantidad_base: 1000
+
+- nombre: "REQUESON"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 4560.00
+  cantidad_base: 1000
+
+- nombre: "RETURADO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2456.00
+  cantidad_base: 1000
+
+- nombre: "ROMERO"
+  unidad_compra: "g"
+  cantidad_compra: 600
+  costo_compra: 2500.00
+  cantidad_base: 600
+
+- nombre: "RON CAUCANO"
+  unidad_compra: "ml"
+  cantidad_compra: 750
+  costo_compra: 18000.00
+  cantidad_base: 750
+
+- nombre: "RUGULA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3700.00
+  cantidad_base: 1000
+
+- nombre: "SAL"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 1850.00
+  cantidad_base: 1000
+
+- nombre: "SAL DE AJO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "SAL DE CEBOLLA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2456.00
+  cantidad_base: 1000
+
+- nombre: "SAL DE PAPRIKA"
+  unidad_compra: "g"
+  cantidad_compra: 100
+  costo_compra: 3580.00
+  cantidad_base: 100
+
+- nombre: "SALAMI"
+  unidad_compra: "g"
+  cantidad_compra: 500
+  costo_compra: 10000.00
+  cantidad_base: 500
+
+- nombre: "SALMON PORCION X 235"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 87000.00
+  cantidad_base: 1000
+
+- nombre: "SALSA BBQ"
+  unidad_compra: "ml"
+  cantidad_compra: 1000
+  costo_compra: 4350.00
+  cantidad_base: 1000
+
+- nombre: "SALSA CHANTILLI"
+  unidad_compra: "ml"
+  cantidad_compra: 350
+  costo_compra: 4800.00
+  cantidad_base: 350
+
+- nombre: "SALSA CHINA"
+  unidad_compra: "ml"
+  cantidad_compra: 1000
+  costo_compra: 3450.00
+  cantidad_base: 1000
+
+- nombre: "SALSA DE HUMO FRASCO"
+  unidad_compra: "ml"
+  cantidad_compra: 1000
+  costo_compra: 8500.00
+  cantidad_base: 1000
+
+- nombre: "SALSA DE OSTRAS"
+  unidad_compra: "ml"
+  cantidad_compra: 1000
+  costo_compra: 3450.00
+  cantidad_base: 1000
+
+- nombre: "SALSA DE OSTRAS LEE KUM KEE  X 255 gr"
+  unidad_compra: "g"
+  cantidad_compra: 255
+  costo_compra: 23200.00
+  cantidad_base: 255
+
+- nombre: "SALSA DE SOYA"
+  unidad_compra: "ml"
+  cantidad_compra: 1000
+  costo_compra: 3400.00
+  cantidad_base: 1000
+
+- nombre: "SALSA DE TOMATE"
+  unidad_compra: "ml"
+  cantidad_compra: 1000
+  costo_compra: 3000.00
+  cantidad_base: 1000
+
+- nombre: "SALSA INGLESA"
+  unidad_compra: "ml"
+  cantidad_compra: 1000
+  costo_compra: 7800.00
+  cantidad_base: 1000
+
+- nombre: "SALSA MAYONESA"
+  unidad_compra: "ml"
+  cantidad_compra: 1000
+  costo_compra: 12400.00
+  cantidad_base: 1000
+
+- nombre: "SALSA ROSADA"
+  unidad_compra: "ml"
+  cantidad_compra: 30.0
+  costo_compra: 237.93
+  cantidad_base: 30.0
+
+- nombre: "SALSA SHOWY"
+  unidad_compra: "ml"
+  cantidad_compra: 600
+  costo_compra: 12000.00
+  cantidad_base: 600
+
+- nombre: "SANCOCHO SOBRE"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2456.00
+  cantidad_base: 1000
+
+- nombre: "SANDIA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 8750.00
+  cantidad_base: 1000
+
+- nombre: "SOBREBARRIGA DE RES"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2345.00
+  cantidad_base: 1000
+
+- nombre: "TOCINETA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3450.00
+  cantidad_base: 1000
+
+- nombre: "TOMATE CHERRY"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3400.00
+  cantidad_base: 1000
+
+- nombre: "TOMATE ROJO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2500.00
+  cantidad_base: 1000
+
+- nombre: "TOMATE VERDE"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 4680.00
+  cantidad_base: 1000
+
+- nombre: "TOMILLO"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 8750.00
+  cantidad_base: 1000
+
+- nombre: "TOSTADAS SUSANITAS"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3450.00
+  cantidad_base: 1000
+
+- nombre: "TRUCHA"
+  unidad_compra: "g"
+  cantidad_compra: 15587
+  costo_compra: 67000.00
+  cantidad_base: 15587
+
+- nombre: "UVA NEGRA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3780.00
+  cantidad_base: 1000
+
+- nombre: "UVA ROJA CHILENA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 2456.00
+  cantidad_base: 1000
+
+- nombre: "UVA VERDE"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3700.00
+  cantidad_base: 1000
+
+- nombre: "UVAS PASAS"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "VAINILLA"
+  unidad_compra: "ml"
+  cantidad_compra: 70
+  costo_compra: 3200.00
+  cantidad_base: 70
+
+- nombre: "VERDURA  MIRE POIX"
+  unidad_compra: "g"
+  cantidad_compra: 377.6
+  costo_compra: 33.02
+  cantidad_base: 377.6
+
+- nombre: "VINAGRE BALSAMICO"
+  unidad_compra: "ml"
+  cantidad_compra: 750
+  costo_compra: 22000.00
+  cantidad_base: 750
+
+- nombre: "VINAGRE BLANCO"
+  unidad_compra: "ml"
+  cantidad_compra: 1000
+  costo_compra: 16000.00
+  cantidad_base: 1000
+
+- nombre: "VINAGRE DE FRUTAS"
+  unidad_compra: "ml"
+  cantidad_compra: 1000
+  costo_compra: 12000.00
+  cantidad_base: 1000
+
+- nombre: "VINAGRE DE VINO"
+  unidad_compra: "ml"
+  cantidad_compra: 1000
+  costo_compra: 23000.00
+  cantidad_base: 1000
+
+- nombre: "VINO BLANCO"
+  unidad_compra: "ml"
+  cantidad_compra: 700
+  costo_compra: 1566.00
+  cantidad_base: 700
+
+- nombre: "VINO TINTO"
+  unidad_compra: "ml"
+  cantidad_compra: 1000
+  costo_compra: 3456.00
+  cantidad_base: 1000
+
+- nombre: "VODKA"
+  unidad_compra: "ml"
+  cantidad_compra: 800
+  costo_compra: 54000.00
+  cantidad_base: 800
+
+- nombre: "YOGUR"
+  unidad_compra: "ml"
+  cantidad_compra: 1000
+  costo_compra: 8000.00
+  cantidad_base: 1000
+
+- nombre: "YUCA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 850.00
+  cantidad_base: 1000
+
+- nombre: "ZANAHORIA"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 4500.00
+  cantidad_base: 1000
+
+- nombre: "ZUQUINY"
+  unidad_compra: "g"
+  cantidad_compra: 1000
+  costo_compra: 4100.00
+  cantidad_base: 1000
+
