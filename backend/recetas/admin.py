@@ -1,12 +1,13 @@
 from decimal import Decimal, ROUND_HALF_UP
 from django.contrib import admin
-from .models import RecetaBase, RecetaIngrediente
+from .models import RecetaBase, RecetaItem
 
 
-class RecetaIngredienteInline(admin.TabularInline):
-    model = RecetaIngrediente
+class RecetaItemInline(admin.TabularInline):
+    model = RecetaItem
+    fk_name = "receta"  # <- ESTE es el fix
     extra = 1
-    autocomplete_fields = ["ingrediente"]
+    autocomplete_fields = ["ingrediente", "subreceta"]
 
 
 @admin.register(RecetaBase)
@@ -23,10 +24,10 @@ class RecetaBaseAdmin(admin.ModelAdmin):
     )
     search_fields = ("numero", "nombre")
     list_filter = ("activo", "fecha")
-    inlines = [RecetaIngredienteInline]
+    inlines = [RecetaItemInline]
 
     def _q2(self, value):
-        return value.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+        return (value or Decimal("0")).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
 
     def peso_total_formateado(self, obj):
         return self._q2(obj.peso_total)

@@ -1,0 +1,85 @@
+- numero: "0001"
+  nombre: "SAL PIMIENTA"
+  fecha: "2026-01-16"
+  margen_seguridad_pct: 3.00
+  porciones: 10
+  ingredientes:
+    - ingrediente: "SAL"
+      cantidad: 3.00
+    - ingrediente: "PIMIENTA NEGRA"
+      cantidad: 2.00
+
+- numero: "0002"
+  nombre: "ADOBO SIMPLE"
+  fecha: "2026-01-16"
+  margen_seguridad_pct: 3.00
+  porciones: 10
+  ingredientes:
+    - receta_base: "0001"
+      cantidad: 1.00
+    - ingrediente: "CEBOLLA BLANCA"
+      cantidad: 10.00
+    - ingrediente: "AJO"
+      cantidad: 5.00
+    - ingrediente: "ACEITE PALMA"
+      cantidad: 6.00
+
+- numero: "0003"
+  nombre: "ADOBO COMPUESTO"
+  fecha: "2026-01-16"
+  margen_seguridad_pct: 3.00
+  porciones: 10
+  ingredientes:
+    - receta_base: "0002"   # ADOBO SIMPLE
+      cantidad: 10.00
+    - receta_base: "0001"   # SAL PIMIENTA
+      cantidad: 2.00
+    - ingrediente: "MOSTAZA"
+      cantidad: 5.00
+    - ingrediente: "SALSA DE SOYA"
+      cantidad: 3.00
+    - ingrediente: "SAL DE AJO"
+      cantidad: 1.00
+    - ingrediente: "SAL DE CEBOLLA"
+      cantidad: 3.00
+
+- numero: "0004"
+  nombre: "MARINADO CARNES"
+  fecha: "2026-01-16"
+  margen_seguridad_pct: 3.00
+  porciones: 10
+  ingredientes:
+    - receta_base: "0003"   # ADOBO COMPUESTO
+      cantidad: 10.00
+    - receta_base: "0002"   # ADOBO SIMPLE
+      cantidad: 5.00
+    - ingrediente: "CERVEZA"
+      cantidad: 12.00
+
+- numero: "0005"
+  nombre: "VEGETALES MIXTOS CONSOME"
+  fecha: "2026-01-16"
+  margen_seguridad_pct: 3.00
+  porciones: 10
+  ingredientes:
+    - receta_base: "0001"   # SAL PIMIENTA
+      cantidad: 2.00
+    - ingrediente: "ZANAHORIA"
+      cantidad: 30.00
+    - ingrediente: "CEBOLLA BLANCA"
+      cantidad: 30.00
+    - ingrediente: "PUERRO"
+      cantidad: 25.00
+    - ingrediente: "APIO"
+      cantidad: 30.00
+    - ingrediente: "AJO"
+      cantidad: 3.00
+    - ingrediente: "TOMILLO"
+      cantidad: 1.00
+    - ingrediente: "LAUREL"
+      cantidad: 1.00
+
+
+
+
+

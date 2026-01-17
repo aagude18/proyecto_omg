@@ -1528,6 +1528,12 @@
   costo_compra: 3580.00
   cantidad_base: 100
 
+- nombre: "SAL PIMIENTA"
+  unidad_compra: "g"
+  cantidad_compra: 100
+  costo_compra: 3580.00
+  cantidad_base: 100
+
 - nombre: "SALAMI"
   unidad_compra: "g"
   cantidad_compra: 500

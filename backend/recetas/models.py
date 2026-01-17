@@ -26,7 +26,8 @@ class RecetaBase(models.Model):
     @property
     def costo_total(self):
         total = Decimal("0")
-        for item in self.items.select_related("ingrediente").all():
+        # Nota: ya no es solo ingrediente; puede ser subreceta
+        for item in self.items.select_related("ingrediente", "subreceta").all():
             total += item.costo_total
         return total
 
@@ -47,18 +48,46 @@ class RecetaBase(models.Model):
         return Decimal("0")
 
 
-class RecetaIngrediente(models.Model):
+class RecetaItem(models.Model):
     receta = models.ForeignKey(RecetaBase, on_delete=models.CASCADE, related_name="items")
-    ingrediente = models.ForeignKey("inventario.Ingrediente", on_delete=models.PROTECT)
+
+    # Exactamente UNO de estos dos:
+    ingrediente = models.ForeignKey("inventario.Ingrediente", null=True, blank=True, on_delete=models.PROTECT)
+    subreceta = models.ForeignKey("recetas.RecetaBase", null=True, blank=True, on_delete=models.PROTECT, related_name="usada_en")
+
     cantidad = models.DecimalField(max_digits=10, decimal_places=2)
 
     class Meta:
-        unique_together = ("receta", "ingrediente")
+        constraints = [
+            models.CheckConstraint(
+                check=(
+                    (models.Q(ingrediente__isnull=False) & models.Q(subreceta__isnull=True)) |
+                    (models.Q(ingrediente__isnull=True) & models.Q(subreceta__isnull=False))
+                ),
+                name="recetaitem_exactamente_uno",
+            ),
+            # Evita repetir el mismo item dos veces en una receta (por ingrediente o por subreceta)
+            models.UniqueConstraint(fields=["receta", "ingrediente"], name="uniq_receta_ingrediente"),
+            models.UniqueConstraint(fields=["receta", "subreceta"], name="uniq_receta_subreceta"),
+        ]
+
+    def __str__(self):
+        if self.ingrediente_id:
+            return f"{self.receta} - {self.ingrediente}"
+        return f"{self.receta} - {self.subreceta}"
 
     @property
-    def costo_gramo(self):
-        return self.ingrediente.costo_unitario_base()
+    def costo_unitario(self):
+        # Caso ingrediente: costo unitario base del inventario
+        if self.ingrediente_id:
+            return self.ingrediente.costo_unitario_base()
+
+        # Caso subreceta: costo por gramo/ml de la subreceta
+        if self.subreceta_id and self.subreceta.peso_total > 0:
+            return self.subreceta.costo_total / self.subreceta.peso_total
+
+        return Decimal("0")
 
     @property
     def costo_total(self):
-        return self.cantidad * self.costo_gramo
+        return self.cantidad * self.costo_unitario
